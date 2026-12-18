@@ -1,0 +1,8 @@
+{
+  "name": "Magalt - Logística & Tecnologia",
+  "description": "Plataforma institucional e de solicitação de propostas da MAGALT – Logística e Tecnologia (Luanda, Angola).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
